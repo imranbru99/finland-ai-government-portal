@@ -1,0 +1,940 @@
+{
+  "name": "Finland",
+  "slug": "finland",
+  "iso2": "FI",
+  "accent": "#003580",
+  "capital": "Helsinki",
+  "officialName": "Suomen tasavalta",
+  "tagline": "Helsinki and the maakunnat, through Petteri Orpo's cabinet.",
+  "population": "About 5.6 million",
+  "departmentsOnline": 16,
+  "languages": [
+    "Finnish",
+    "Swedish"
+  ],
+  "heroVariant": "banner",
+  "valueProps": [
+    "Orpo's cabinet portfolios, including climate and European affairs.",
+    "Maakunta, municipality and locality, plus Åland.",
+    "Kela and the wellbeing-services counties are named where they actually pay or treat."
+  ],
+  "priorityServices": [
+    "valtioneuvosto",
+    "valtiovarain",
+    "opetus",
+    "maa-metsa",
+    "puolustus",
+    "kehitys"
+  ],
+  "nationalFocus": "Send health and benefit questions toward Kela and the social-affairs minister, and school questions to the education minister.",
+  "geo": {
+    "levels": [
+      "Maakunta",
+      "Kunta",
+      "Taajama"
+    ],
+    "regions": [
+      {
+        "name": "Uusimaa",
+        "districts": [
+          {
+            "name": "Helsinki",
+            "areas": [
+              "Kamppi",
+              "Kallio",
+              "Vuosaari"
+            ]
+          },
+          {
+            "name": "Espoo",
+            "areas": [
+              "Tapiola",
+              "Leppävaara",
+              "Espoon keskus"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Varsinais-Suomi",
+        "districts": [
+          {
+            "name": "Turku",
+            "areas": [
+              "Keskusta",
+              "Varissuo"
+            ]
+          },
+          {
+            "name": "Salo",
+            "areas": [
+              "Salo",
+              "Halikko"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Pirkanmaa",
+        "districts": [
+          {
+            "name": "Tampere",
+            "areas": [
+              "Keskusta",
+              "Hervanta"
+            ]
+          },
+          {
+            "name": "Nokia",
+            "areas": [
+              "Nokia",
+              "Siuro"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Pohjois-Pohjanmaa",
+        "districts": [
+          {
+            "name": "Oulu",
+            "areas": [
+              "Keskusta",
+              "Tuira"
+            ]
+          },
+          {
+            "name": "Raahe",
+            "areas": [
+              "Raahe",
+              "Pattijoki"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Lappi",
+        "districts": [
+          {
+            "name": "Rovaniemi",
+            "areas": [
+              "Keskusta",
+              "Saarenkylä"
+            ]
+          },
+          {
+            "name": "Inari",
+            "areas": [
+              "Ivalo",
+              "Inari"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ahvenanmaa",
+        "districts": [
+          {
+            "name": "Maarianhamina",
+            "areas": [
+              "Maarianhamina",
+              "Jomala"
+            ]
+          },
+          {
+            "name": "Eckerö",
+            "areas": [
+              "Eckerö",
+              "Hammarland"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Parliamentary republic. The president leads foreign policy with the government, and the prime minister, backed by the Eduskunta, heads the government.",
+  "executive": "President Alexander Stubb is head of state and Prime Minister Petteri Orpo leads the government, with Riikka Purra as finance minister and deputy prime minister. Verified 2 December 2026 against the English Wikipedia list of current heads of state and government (last edited 30 November 2026) and the cabinet page cited below.",
+  "repoDescription": "Finland services for Petteri Orpo's cabinet: social affairs and health with Kela, the education ministry, and the wellbeing-services counties, across the maakunnat including Åland.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Orpo_cabinet",
+    "https://valtioneuvosto.fi/"
+  ],
+  "ministries": [
+    {
+      "slug": "valtioneuvosto",
+      "name": "Valtioneuvoston kanslia (Prime Minister's Office)",
+      "description": "Valtioneuvoston kanslia (Prime Minister's Office) is the desk residents of Suomen tasavalta use for Hallitusohjelma, Valtioneuvoston päätös, and Kansalaisaloitteen siirto. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Landmark",
+      "services": [
+        {
+          "name": "Hallitusohjelma",
+          "description": "Hallitusohjelma is a live service of Valtioneuvoston kanslia (Prime Minister's Office). The counter in Suomen tasavalta records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Valtioneuvoston päätös",
+          "description": "Valtioneuvoston päätös is a live service of Valtioneuvoston kanslia (Prime Minister's Office). The counter in Suomen tasavalta records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Kansalaisaloitteen siirto",
+          "description": "Kansalaisaloitteen siirto is a live service of Valtioneuvoston kanslia (Prime Minister's Office). The counter in Suomen tasavalta records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Hallitusohjelma file was sent back because the name on the form does not match the civil register used by Valtioneuvoston kanslia (Prime Minister's Office).",
+        "The receipt for Valtioneuvoston päätös is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Kansalaisaloitteen siirto without travelling twice."
+      ],
+      "documentTips": [
+        "For Hallitusohjelma, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Valtioneuvoston päätös, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Hallitusohjelma",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Valtioneuvoston kanslia (Prime Minister's Office). Ask whether Hallitusohjelma is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Hallitusohjelma with the name and date already held for Valtioneuvoston päätös."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Kansalaisaloitteen siirto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "valtiovarain",
+      "name": "Valtiovarainministeriö (Finance)",
+      "description": "Valtiovarainministeriö (Finance) is the desk residents of Suomen tasavalta use for Verotuspäätös, Ennakkoperintä, and Verovelkatodistus. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Banknote",
+      "services": [
+        {
+          "name": "Verotuspäätös",
+          "description": "Verotuspäätös is a live service of Valtiovarainministeriö (Finance). The counter in Suomen tasavalta records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Ennakkoperintä",
+          "description": "Ennakkoperintä is a live service of Valtiovarainministeriö (Finance). The counter in Suomen tasavalta records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Verovelkatodistus",
+          "description": "Verovelkatodistus is a live service of Valtiovarainministeriö (Finance). The counter in Suomen tasavalta records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Verotuspäätös file was sent back because the name on the form does not match the civil register used by Valtiovarainministeriö (Finance).",
+        "The receipt for Ennakkoperintä is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Verovelkatodistus without travelling twice."
+      ],
+      "documentTips": [
+        "For Verotuspäätös, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Ennakkoperintä, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Verotuspäätös",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Valtiovarainministeriö (Finance). Ask whether Verotuspäätös is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Verotuspäätös with the name and date already held for Ennakkoperintä."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Verovelkatodistus."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "opetus",
+      "name": "Opetusministeri (Education)",
+      "description": "Opetusministeri (Education) is the desk residents of Suomen tasavalta use for Oppivelvollisuus, Ylioppilastutkinto, and Opintotuki. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "GraduationCap",
+      "role": "education",
+      "services": [
+        {
+          "name": "Oppivelvollisuus",
+          "description": "Oppivelvollisuus is a live service of Opetusministeri (Education). The counter in Suomen tasavalta records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Ylioppilastutkinto",
+          "description": "Ylioppilastutkinto is a live service of Opetusministeri (Education). The counter in Suomen tasavalta records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Opintotuki",
+          "description": "Opintotuki is a live service of Opetusministeri (Education). The counter in Suomen tasavalta records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Oppivelvollisuus file was sent back because the name on the form does not match the civil register used by Opetusministeri (Education).",
+        "The receipt for Ylioppilastutkinto is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Opintotuki without travelling twice."
+      ],
+      "documentTips": [
+        "For Oppivelvollisuus, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Ylioppilastutkinto, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Oppivelvollisuus",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Opetusministeri (Education). Ask whether Oppivelvollisuus is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Oppivelvollisuus with the name and date already held for Ylioppilastutkinto."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Opintotuki."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "maa-metsa",
+      "name": "Maa- ja metsätalousministeriö (Agriculture and Forestry)",
+      "description": "Maa- ja metsätalousministeriö (Agriculture and Forestry) is the desk residents of Suomen tasavalta use for Maataloustuki, Metsänkäyttöilmoitus, and Eläinrekisteri. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Trees",
+      "services": [
+        {
+          "name": "Maataloustuki",
+          "description": "Maataloustuki is a live service of Maa- ja metsätalousministeriö (Agriculture and Forestry). The counter in Suomen tasavalta records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Metsänkäyttöilmoitus",
+          "description": "Metsänkäyttöilmoitus is a live service of Maa- ja metsätalousministeriö (Agriculture and Forestry). The counter in Suomen tasavalta records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Eläinrekisteri",
+          "description": "Eläinrekisteri is a live service of Maa- ja metsätalousministeriö (Agriculture and Forestry). The counter in Suomen tasavalta records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Maataloustuki file was sent back because the name on the form does not match the civil register used by Maa- ja metsätalousministeriö (Agriculture and Forestry).",
+        "The receipt for Metsänkäyttöilmoitus is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Eläinrekisteri without travelling twice."
+      ],
+      "documentTips": [
+        "For Maataloustuki, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Metsänkäyttöilmoitus, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Maataloustuki",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Maa- ja metsätalousministeriö (Agriculture and Forestry). Ask whether Maataloustuki is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Maataloustuki with the name and date already held for Metsänkäyttöilmoitus."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Eläinrekisteri."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "puolustus",
+      "name": "Puolustusministeriö (Defence)",
+      "description": "Puolustusministeriö (Defence) is the desk residents of Suomen tasavalta use for Asevelvollisuus, Kertausharjoitus, and Reserviläiskortti. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Shield",
+      "services": [
+        {
+          "name": "Asevelvollisuus",
+          "description": "Asevelvollisuus is a live service of Puolustusministeriö (Defence). The counter in Suomen tasavalta records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Kertausharjoitus",
+          "description": "Kertausharjoitus is a live service of Puolustusministeriö (Defence). The counter in Suomen tasavalta records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Reserviläiskortti",
+          "description": "Reserviläiskortti is a live service of Puolustusministeriö (Defence). The counter in Suomen tasavalta records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Asevelvollisuus file was sent back because the name on the form does not match the civil register used by Puolustusministeriö (Defence).",
+        "The receipt for Kertausharjoitus is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Reserviläiskortti without travelling twice."
+      ],
+      "documentTips": [
+        "For Asevelvollisuus, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Kertausharjoitus, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Asevelvollisuus",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Puolustusministeriö (Defence). Ask whether Asevelvollisuus is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Asevelvollisuus with the name and date already held for Kertausharjoitus."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Reserviläiskortti."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "kehitys",
+      "name": "Kehitysyhteistyö- ja ulkomaankauppaministeri (Development and Foreign Trade)",
+      "description": "Kehitysyhteistyö- ja ulkomaankauppaministeri (Development and Foreign Trade) is the desk residents of Suomen tasavalta use for Team Finland -palvelu, Vientilupa, and Kehitysyhteistyöhanke. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Ship",
+      "services": [
+        {
+          "name": "Team Finland -palvelu",
+          "description": "Team Finland -palvelu is a live service of Kehitysyhteistyö- ja ulkomaankauppaministeri (Development and Foreign Trade). The counter in Suomen tasavalta records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Vientilupa",
+          "description": "Vientilupa is a live service of Kehitysyhteistyö- ja ulkomaankauppaministeri (Development and Foreign Trade). The counter in Suomen tasavalta records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Kehitysyhteistyöhanke",
+          "description": "Kehitysyhteistyöhanke is a live service of Kehitysyhteistyö- ja ulkomaankauppaministeri (Development and Foreign Trade). The counter in Suomen tasavalta records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Team Finland -palvelu file was sent back because the name on the form does not match the civil register used by Kehitysyhteistyö- ja ulkomaankauppaministeri (Development and Foreign Trade).",
+        "The receipt for Vientilupa is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Kehitysyhteistyöhanke without travelling twice."
+      ],
+      "documentTips": [
+        "For Team Finland -palvelu, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Vientilupa, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Team Finland -palvelu",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Kehitysyhteistyö- ja ulkomaankauppaministeri (Development and Foreign Trade). Ask whether Team Finland -palvelu is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Team Finland -palvelu with the name and date already held for Vientilupa."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Kehitysyhteistyöhanke."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "talous",
+      "name": "Elinkeinoministeri (Economic Affairs)",
+      "description": "Elinkeinoministeri (Economic Affairs) is the desk residents of Suomen tasavalta use for Yritysrekisteri, Investointituki, and Työ- ja elinkeinotoimiston lupa. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Factory",
+      "services": [
+        {
+          "name": "Yritysrekisteri",
+          "description": "Yritysrekisteri is a live service of Elinkeinoministeri (Economic Affairs). The counter in Suomen tasavalta records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Investointituki",
+          "description": "Investointituki is a live service of Elinkeinoministeri (Economic Affairs). The counter in Suomen tasavalta records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Työ- ja elinkeinotoimiston lupa",
+          "description": "Työ- ja elinkeinotoimiston lupa is a live service of Elinkeinoministeri (Economic Affairs). The counter in Suomen tasavalta records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Yritysrekisteri file was sent back because the name on the form does not match the civil register used by Elinkeinoministeri (Economic Affairs).",
+        "The receipt for Investointituki is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Työ- ja elinkeinotoimiston lupa without travelling twice."
+      ],
+      "documentTips": [
+        "For Yritysrekisteri, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Investointituki, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Yritysrekisteri",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Elinkeinoministeri (Economic Affairs). Ask whether Yritysrekisteri is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Yritysrekisteri with the name and date already held for Investointituki."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Työ- ja elinkeinotoimiston lupa."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "tyollisyys",
+      "name": "Työministeri (Employment)",
+      "description": "Työministeri (Employment) is the desk residents of Suomen tasavalta use for Työttömyysturva, Työnhaku, and Muutosturva. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Briefcase",
+      "services": [
+        {
+          "name": "Työttömyysturva",
+          "description": "Työttömyysturva is a live service of Työministeri (Employment). The counter in Suomen tasavalta records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Työnhaku",
+          "description": "Työnhaku is a live service of Työministeri (Employment). The counter in Suomen tasavalta records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Muutosturva",
+          "description": "Muutosturva is a live service of Työministeri (Employment). The counter in Suomen tasavalta records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Työttömyysturva file was sent back because the name on the form does not match the civil register used by Työministeri (Employment).",
+        "The receipt for Työnhaku is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Muutosturva without travelling twice."
+      ],
+      "documentTips": [
+        "For Työttömyysturva, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Työnhaku, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Työttömyysturva",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Työministeri (Employment). Ask whether Työttömyysturva is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Työttömyysturva with the name and date already held for Työnhaku."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Muutosturva."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ilmasto",
+      "name": "Ympäristö- ja ilmastoministeri (Climate and the Environment)",
+      "description": "Ympäristö- ja ilmastoministeri (Climate and the Environment) is the desk residents of Suomen tasavalta use for Ympäristölupa, Kaavavalitus, and Ilmastotuki. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Leaf",
+      "services": [
+        {
+          "name": "Ympäristölupa",
+          "description": "Ympäristölupa is a live service of Ympäristö- ja ilmastoministeri (Climate and the Environment). The counter in Suomen tasavalta records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Kaavavalitus",
+          "description": "Kaavavalitus is a live service of Ympäristö- ja ilmastoministeri (Climate and the Environment). The counter in Suomen tasavalta records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Ilmastotuki",
+          "description": "Ilmastotuki is a live service of Ympäristö- ja ilmastoministeri (Climate and the Environment). The counter in Suomen tasavalta records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Ympäristölupa file was sent back because the name on the form does not match the civil register used by Ympäristö- ja ilmastoministeri (Climate and the Environment).",
+        "The receipt for Kaavavalitus is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Ilmastotuki without travelling twice."
+      ],
+      "documentTips": [
+        "For Ympäristölupa, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Kaavavalitus, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Ympäristölupa",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ympäristö- ja ilmastoministeri (Climate and the Environment). Ask whether Ympäristölupa is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Ympäristölupa with the name and date already held for Kaavavalitus."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Ilmastotuki."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "eurooppa",
+      "name": "Eurooppa- ja omistajaohjausministeri (European Affairs and Ownership Steering)",
+      "description": "Eurooppa- ja omistajaohjausministeri (European Affairs and Ownership Steering) is the desk residents of Suomen tasavalta use for EU-asian lausunto, Valtionyhtiön omistajaohjaus, and Eurooppa-neuvoston muistio. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Globe",
+      "services": [
+        {
+          "name": "EU-asian lausunto",
+          "description": "EU-asian lausunto is a live service of Eurooppa- ja omistajaohjausministeri (European Affairs and Ownership Steering). The counter in Suomen tasavalta records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Valtionyhtiön omistajaohjaus",
+          "description": "Valtionyhtiön omistajaohjaus is a live service of Eurooppa- ja omistajaohjausministeri (European Affairs and Ownership Steering). The counter in Suomen tasavalta records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Eurooppa-neuvoston muistio",
+          "description": "Eurooppa-neuvoston muistio is a live service of Eurooppa- ja omistajaohjausministeri (European Affairs and Ownership Steering). The counter in Suomen tasavalta records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A EU-asian lausunto file was sent back because the name on the form does not match the civil register used by Eurooppa- ja omistajaohjausministeri (European Affairs and Ownership Steering).",
+        "The receipt for Valtionyhtiön omistajaohjaus is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Eurooppa-neuvoston muistio without travelling twice."
+      ],
+      "documentTips": [
+        "For EU-asian lausunto, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Valtionyhtiön omistajaohjaus, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File EU-asian lausunto",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Eurooppa- ja omistajaohjausministeri (European Affairs and Ownership Steering). Ask whether EU-asian lausunto is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for EU-asian lausunto with the name and date already held for Valtionyhtiön omistajaohjaus."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Eurooppa-neuvoston muistio."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ulko",
+      "name": "Ulkoministeriö (Foreign Affairs)",
+      "description": "Ulkoministeriö (Foreign Affairs) is the desk residents of Suomen tasavalta use for Suomen passi, Laillistus, and Ulkomailla asuvan rekisteröinti. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Globe",
+      "services": [
+        {
+          "name": "Suomen passi",
+          "description": "Suomen passi is a live service of Ulkoministeriö (Foreign Affairs). The counter in Suomen tasavalta records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Laillistus",
+          "description": "Laillistus is a live service of Ulkoministeriö (Foreign Affairs). The counter in Suomen tasavalta records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Ulkomailla asuvan rekisteröinti",
+          "description": "Ulkomailla asuvan rekisteröinti is a live service of Ulkoministeriö (Foreign Affairs). The counter in Suomen tasavalta records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Suomen passi file was sent back because the name on the form does not match the civil register used by Ulkoministeriö (Foreign Affairs).",
+        "The receipt for Laillistus is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Ulkomailla asuvan rekisteröinti without travelling twice."
+      ],
+      "documentTips": [
+        "For Suomen passi, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Laillistus, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Suomen passi",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ulkoministeriö (Foreign Affairs). Ask whether Suomen passi is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Suomen passi with the name and date already held for Laillistus."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Ulkomailla asuvan rekisteröinti."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sisa",
+      "name": "Sisäministeriö (Interior)",
+      "description": "Sisäministeriö (Interior) is the desk residents of Suomen tasavalta use for Henkilökortti, Oleskelulupa, and Poliisin asianumero. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Shield",
+      "services": [
+        {
+          "name": "Henkilökortti",
+          "description": "Henkilökortti is a live service of Sisäministeriö (Interior). The counter in Suomen tasavalta records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Oleskelulupa",
+          "description": "Oleskelulupa is a live service of Sisäministeriö (Interior). The counter in Suomen tasavalta records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Poliisin asianumero",
+          "description": "Poliisin asianumero is a live service of Sisäministeriö (Interior). The counter in Suomen tasavalta records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Henkilökortti file was sent back because the name on the form does not match the civil register used by Sisäministeriö (Interior).",
+        "The receipt for Oleskelulupa is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Poliisin asianumero without travelling twice."
+      ],
+      "documentTips": [
+        "For Henkilökortti, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Oleskelulupa, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Henkilökortti",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Sisäministeriö (Interior). Ask whether Henkilökortti is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Henkilökortti with the name and date already held for Oleskelulupa."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Poliisin asianumero."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "oikeus",
+      "name": "Oikeusministeriö (Justice)",
+      "description": "Oikeusministeriö (Justice) is the desk residents of Suomen tasavalta use for Rikosrekisteriote, Oikeusapuhakemus, and Kaupparekisteriote. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Scale",
+      "services": [
+        {
+          "name": "Rikosrekisteriote",
+          "description": "Rikosrekisteriote is a live service of Oikeusministeriö (Justice). The counter in Suomen tasavalta records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Oikeusapuhakemus",
+          "description": "Oikeusapuhakemus is a live service of Oikeusministeriö (Justice). The counter in Suomen tasavalta records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Kaupparekisteriote",
+          "description": "Kaupparekisteriote is a live service of Oikeusministeriö (Justice). The counter in Suomen tasavalta records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Rikosrekisteriote file was sent back because the name on the form does not match the civil register used by Oikeusministeriö (Justice).",
+        "The receipt for Oikeusapuhakemus is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Kaupparekisteriote without travelling twice."
+      ],
+      "documentTips": [
+        "For Rikosrekisteriote, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Oikeusapuhakemus, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Rikosrekisteriote",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Oikeusministeriö (Justice). Ask whether Rikosrekisteriote is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Rikosrekisteriote with the name and date already held for Oikeusapuhakemus."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Kaupparekisteriote."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "kunta",
+      "name": "Kunta- ja alueministeri (Local and Regional Government)",
+      "description": "Kunta- ja alueministeri (Local and Regional Government) is the desk residents of Suomen tasavalta use for Kuntapäätös, Hyvinvointialueen palvelu, and Kotikunta. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Building2",
+      "services": [
+        {
+          "name": "Kuntapäätös",
+          "description": "Kuntapäätös is a live service of Kunta- ja alueministeri (Local and Regional Government). The counter in Suomen tasavalta records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Hyvinvointialueen palvelu",
+          "description": "Hyvinvointialueen palvelu is a live service of Kunta- ja alueministeri (Local and Regional Government). The counter in Suomen tasavalta records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Kotikunta",
+          "description": "Kotikunta is a live service of Kunta- ja alueministeri (Local and Regional Government). The counter in Suomen tasavalta records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Kuntapäätös file was sent back because the name on the form does not match the civil register used by Kunta- ja alueministeri (Local and Regional Government).",
+        "The receipt for Hyvinvointialueen palvelu is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Kotikunta without travelling twice."
+      ],
+      "documentTips": [
+        "For Kuntapäätös, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Hyvinvointialueen palvelu, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Kuntapäätös",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Kunta- ja alueministeri (Local and Regional Government). Ask whether Kuntapäätös is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Kuntapäätös with the name and date already held for Hyvinvointialueen palvelu."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Kotikunta."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "tiede",
+      "name": "Tiede- ja kulttuuriministeri (Science and Culture)",
+      "description": "Tiede- ja kulttuuriministeri (Science and Culture) is the desk residents of Suomen tasavalta use for Kulttuuriavustus, Tutkimusrahoitus, and Kirjastokortti. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "BookOpen",
+      "services": [
+        {
+          "name": "Kulttuuriavustus",
+          "description": "Kulttuuriavustus is a live service of Tiede- ja kulttuuriministeri (Science and Culture). The counter in Suomen tasavalta records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Tutkimusrahoitus",
+          "description": "Tutkimusrahoitus is a live service of Tiede- ja kulttuuriministeri (Science and Culture). The counter in Suomen tasavalta records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Kirjastokortti",
+          "description": "Kirjastokortti is a live service of Tiede- ja kulttuuriministeri (Science and Culture). The counter in Suomen tasavalta records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Kulttuuriavustus file was sent back because the name on the form does not match the civil register used by Tiede- ja kulttuuriministeri (Science and Culture).",
+        "The receipt for Tutkimusrahoitus is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Kirjastokortti without travelling twice."
+      ],
+      "documentTips": [
+        "For Kulttuuriavustus, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Tutkimusrahoitus, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Kulttuuriavustus",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Tiede- ja kulttuuriministeri (Science and Culture). Ask whether Kulttuuriavustus is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Kulttuuriavustus with the name and date already held for Tutkimusrahoitus."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Kirjastokortti."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sosiaali",
+      "name": "Sosiaali- ja terveysministeriö (Social Affairs and Health)",
+      "description": "Sosiaali- ja terveysministeriö (Social Affairs and Health) is the desk residents of Suomen tasavalta use for Kela-kortti, Hoitotakuu, and Rokotustodistus. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "HeartPulse",
+      "role": "health",
+      "services": [
+        {
+          "name": "Kela-kortti",
+          "description": "Kela-kortti is a live service of Sosiaali- ja terveysministeriö (Social Affairs and Health). The counter in Suomen tasavalta records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Hoitotakuu",
+          "description": "Hoitotakuu is a live service of Sosiaali- ja terveysministeriö (Social Affairs and Health). The counter in Suomen tasavalta records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Rokotustodistus",
+          "description": "Rokotustodistus is a live service of Sosiaali- ja terveysministeriö (Social Affairs and Health). The counter in Suomen tasavalta records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Kela-kortti file was sent back because the name on the form does not match the civil register used by Sosiaali- ja terveysministeriö (Social Affairs and Health).",
+        "The receipt for Hoitotakuu is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Rokotustodistus without travelling twice."
+      ],
+      "documentTips": [
+        "For Kela-kortti, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Hoitotakuu, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Kela-kortti",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Sosiaali- ja terveysministeriö (Social Affairs and Health). Ask whether Kela-kortti is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Kela-kortti with the name and date already held for Hoitotakuu."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Rokotustodistus."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
